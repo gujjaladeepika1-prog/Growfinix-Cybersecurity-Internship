@@ -1,0 +1,29 @@
+========== OSINT PASSIVE RECON REPORT ==========
+Target: python.org
+Generated: 2026-07-01 15:43:51 UTC
+
+1. Domain Information
+- Domain Name: python.org
+- Registrar: Gandi SAS
+- Creation Date: 1995-03-27 05:00:00+00:00
+- Expiration Date: 2033-03-28 05:00:00+00:00
+- Resolved IPs: 151.101.128.223, 151.101.0.223, 151.101.64.223, 151.101.192.223
+
+2. Surface Reconnaissance
+- Public pages discovered: 8
+- Emails found: 0
+- Subdomains found: 13
+- Email addresses: None found
+- Discovered subdomains: analytics.python.org, blog.python.org, devguide.python.org, docs.python.org, donate.python.org, jobs.python.org, mail.python.org, peps.python.org, policies.python.org, status.python.org, translations.python.org, wiki.python.org, www.python.org
+
+3. Initial Threat Summary
+- Passive reconnaissance completed against a public-facing target.
+- Review discovered email addresses and subdomains for phishing, impersonation, or credential reuse risks.
+- For GitHub credential leakage checks, use a dedicated authorized workflow or a controlled mock target.
+
+4. Recommended Next Steps
+- Verify the discovered hosts and email addresses in a safe environment.
+- Review public code repositories and exposed documentation for leaked secrets.
+- Save this report and continue with deeper validation only on authorized targets.
+
+========== RECON COMPLETE ==========
