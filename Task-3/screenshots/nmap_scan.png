@@ -1,0 +1,4 @@
+Nmap scan output captured from terminal:
+135/tcp open msrpc
+445/tcp open microsoft-ds
+3306/tcp open mysql
